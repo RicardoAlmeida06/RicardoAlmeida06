@@ -23,8 +23,8 @@ Estudante de **Ciência da Computação** na Universidade Maurício de Nassau (U
 - **[Smart Task Manager](https://github.com/RicardoAlmeida06/smart-task-manager):** Gerenciador de tarefas com persistência em LocalStorage (JS).
 
 ## 📫 Como me encontrar
-- [cite_start]**LinkedIn:** [linkedin.com/in/ricardo-cézar-21958221b/](https://www.linkedin.com/in/ricardo-cézar-21958221b/) [cite: 6]
-- [cite_start]**Email:** devricardocoalmeida@gmail.com [cite: 5]
+- **LinkedIn:** [linkedin.com/in/ricardo-cézar-21958221b/](https://www.linkedin.com/in/ricardo-cézar-21958221b/) 
+- **Email:** devricardocoalmeida@gmail.com
 
 ---
-[cite_start]*"Sempre em busca de conhecimentos e aprendizagens."* [cite: 30]
+*"Sempre em busca de conhecimentos e aprendizagens."*
